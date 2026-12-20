@@ -1,16 +1,17 @@
-## Hi there 👋
+# Akshat Yadav
 
-<!--
-**akshattheta09-bit/akshattheta09-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build developer tools and web applications. I’m especially interested in how software can explain a problem, from a risky change in a pull request to a circular dependency that blocks an installation.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [ForgeReview](https://github.com/akshattheta09-bit/ForgeReview) · Python, FastAPI, Streamlit
+
+A code review assistant for GitHub pull requests. It maps static analysis findings to the lines that changed and suggests fixes for reviewers to consider.
+
+### [DepGraph](https://github.com/akshattheta09-bit/DepGraph) · Java, Spring Boot
+
+A dependency resolver that shows which packages to install first. When no valid order exists, it traces the cycle so you can see which packages depend on one another.
+
+### [PlacementBridge](https://github.com/akshattheta09-bit/PlacementBridge) · Next.js, Prisma, PostgreSQL
+
+An academic prototype for campus recruitment. It uses simulated student and staff accounts to explore how placement notices move through review and approval.
