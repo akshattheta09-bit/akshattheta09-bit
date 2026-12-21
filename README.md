@@ -15,3 +15,7 @@ A dependency resolver that shows which packages to install first. When no valid 
 ### [PlacementBridge](https://github.com/akshattheta09-bit/PlacementBridge) · Next.js, Prisma, PostgreSQL
 
 An academic prototype for campus recruitment. It uses simulated student and staff accounts to explore how placement notices move through review and approval.
+
+## Open source
+
+[Lightpanda browser #5289](https://github.com/lightpanda-io/browser/pull/5289) — Merged a fix for triple-click text-field selection and added a regression test for Playwright/Puppeteer-style input.
